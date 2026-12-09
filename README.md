@@ -1,16 +1,25 @@
-## Hi there 👋
+# David Mayan
 
-<!--
-**emcdouble-source/emcdouble-source** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Founder, One Agent Enterprise — Queens, New York City**
 
-Here are some ideas to get you started:
+I run a fixed team of 60 AI agents that operates five real businesses end to end — standing protocols, scheduled research, and a human decision where it counts. This profile is where the builder side of that work lives.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## The five businesses
+
+- **One Agent Enterprise** — the AI-agent guide for independent artists and small businesses: how one owner runs his companies on a fixed AI team. [oneagententerprise.com](https://oneagententerprise.com)
+- **Ace & Deuce Records** — my record label; I record as **emcdouble**. [emcdouble.net](https://emcdouble.net)
+- **Two Tongues Studio** — websites and SEO for independent artists and small businesses.
+- **Quintasonic** — done-for-you music services for artists: EPKs, release campaigns, sync pitching, clean audio prep.
+- **emcdouble Media Group** — TV and film development and pitching.
+
+## Currently building
+
+- The One Agent Enterprise system and guide — a 60-agent fixed team (one role per seat, no rotation) running real operations: releases, outreach, client work, research, and books.
+- On the demo circuit with the live system: **AI Tinkerers NYC** (AI Agents in Production Demo Day), **AGNTCon + MCPCon North America 2027** (session submitted), **Global AI Conference NYC** (session submitted).
+
+## Elsewhere
+
+- One Agent Enterprise — https://oneagententerprise.com
+- emcdouble / Ace & Deuce Records — https://emcdouble.net
+- LinkedIn — https://www.linkedin.com/in/david-mayan-255b7390
+- X — https://x.com/edubnewjeruz
