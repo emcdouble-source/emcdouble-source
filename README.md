@@ -15,11 +15,13 @@ I run a fixed team of 60 AI agents that operates five real businesses end to end
 ## Currently building
 
 - The One Agent Enterprise system and guide — a 60-agent fixed team (one role per seat, no rotation) running real operations: releases, outreach, client work, research, and books.
-- On the demo circuit with the live system: **AI Tinkerers NYC** (AI Agents in Production Demo Day), **AGNTCon + MCPCon North America 2027** (session submitted), **Global AI Conference NYC** (session submitted).
+- On the demo circuit with the live system: **AI Tinkerers NYC** (AI Agents in Production Demo Day, 14 Dec 2026), **AGNTCon + MCPCon North America 2027** (CFP open — session prepared), **Global AI Conference NYC** (CFP open — session prepared).
+- Member of **AI Lounge**, the invite-only AI founder community (joined Dec 2026).
 
 ## Elsewhere
 
 - One Agent Enterprise — https://oneagententerprise.com
+- AI Lounge — https://ai.lounge.ai/@emcdouble-source
 - emcdouble / Ace & Deuce Records — https://emcdouble.net
 - LinkedIn — https://www.linkedin.com/in/david-mayan-255b7390
 - X — https://x.com/edubnewjeruz
