@@ -4,7 +4,7 @@
 
 New York State business owner. I am the founder and owner of five businesses, run as sole-proprietor ventures, and I operate them with a fixed team of 90 AI agents — one role per seat, no rotation — under standing protocols, scheduled research, and a human decision where it counts. This profile is where the builder side of that work lives.
 
-I also record as **emcdouble**, and I work as a carpenter at ADC Construction.
+I also record as **emcdouble**, I am the author of the AI-agent guide published by One Agent Enterprise and of my memoir, and I work as a carpenter at ADC Construction.
 
 ## The five businesses
 
