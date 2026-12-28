@@ -19,7 +19,7 @@ I also record as **emcdouble**, I am the author of the AI-agent guide published 
 - Carpenter at **ADC Construction** — carpentry and heavy infrastructure construction work in New York City.
 - Bilingual — Spanish and English.
 - Member of **AI Lounge**, the invite-only AI founder community (joined Dec 2026).
-- On the demo circuit with the live One Agent Enterprise system: **AI Tinkerers NYC** (AI Agents in Production Demo Day, 14 Dec 2026), **AGNTCon + MCPCon North America 2027** (CFP open — session prepared), **Global AI Conference NYC** (CFP open — session prepared).
+- On the demo and speaker circuit with the live One Agent Enterprise system: **AI Tinkerers NYC** (AI Agents in Production Demo Day, 14 Dec 2026), **Global AI Conference NYC** (CFP open — session prepared). Speaker proposals submitted: **Software Factory Summit 2027** (virtual, March 2027), **O'Reilly AI Codecon** (virtual, March 2027), **Code Europe AI 2027** (online day, April 2027), **Agentic Organisations Summit 2027** (online, March 2027).
 - **Lumpy Oatmeal** — a radio app built with the agent team for Android, iPhone and Muse Charm, with a self-refreshing station registry browsable by country, region and category.
 
 ## Elsewhere
